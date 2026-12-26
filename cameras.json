@@ -1,0 +1,246 @@
+{
+  "cameras": [
+    {
+      "id": "dji-p1-24",
+      "imageHeight": 5460,
+      "imageWidth": 8192,
+      "lens": {
+        "focalLength": 24.0,
+        "sensorHeight": 24.0,
+        "sensorWidth": 35.9
+      },
+      "maker": "DJI",
+      "name": "DJI Zenmuse P1, 24 mm lens",
+      "source": "https://enterprise.dji.com/zenmuse-p1/specs"
+    },
+    {
+      "id": "dji-p1-35",
+      "imageHeight": 5460,
+      "imageWidth": 8192,
+      "lens": {
+        "focalLength": 35.0,
+        "sensorHeight": 24.0,
+        "sensorWidth": 35.9
+      },
+      "maker": "DJI",
+      "name": "DJI Zenmuse P1, 35 mm lens",
+      "source": "https://enterprise.dji.com/zenmuse-p1/specs"
+    },
+    {
+      "id": "dji-p1-50",
+      "imageHeight": 5460,
+      "imageWidth": 8192,
+      "lens": {
+        "focalLength": 50.0,
+        "sensorHeight": 24.0,
+        "sensorWidth": 35.9
+      },
+      "maker": "DJI",
+      "name": "DJI Zenmuse P1, 50 mm lens",
+      "source": "https://enterprise.dji.com/zenmuse-p1/specs"
+    },
+    {
+      "id": "dji-mavic-3e",
+      "imageHeight": 3956,
+      "imageWidth": 5280,
+      "lens": {
+        "viewDiagonal": 84.0
+      },
+      "maker": "DJI",
+      "name": "DJI Mavic 3E, wide",
+      "source": "https://enterprise.dji.com/mavic-3-enterprise/specs"
+    },
+    {
+      "id": "dji-mavic-3t",
+      "imageHeight": 6000,
+      "imageWidth": 8000,
+      "lens": {
+        "viewDiagonal": 84.0
+      },
+      "maker": "DJI",
+      "name": "DJI Mavic 3T, wide",
+      "source": "https://enterprise.dji.com/mavic-3-enterprise/specs"
+    },
+    {
+      "id": "dji-matrice-4e",
+      "imageHeight": 3956,
+      "imageWidth": 5280,
+      "lens": {
+        "viewDiagonal": 84.0
+      },
+      "maker": "DJI",
+      "name": "DJI Matrice 4E, wide",
+      "source": "https://enterprise.dji.com/matrice-4-series/specs"
+    },
+    {
+      "id": "dji-phantom-4-rtk",
+      "imageHeight": 3648,
+      "imageWidth": 5472,
+      "lens": {
+        "viewDiagonal": 84.0
+      },
+      "maker": "DJI",
+      "name": "DJI Phantom 4 RTK",
+      "source": "https://ag.dji.com/phantom-4-rtk/specs"
+    },
+    {
+      "id": "dji-mavic-3m-rgb",
+      "imageHeight": 3956,
+      "imageWidth": 5280,
+      "lens": {
+        "viewDiagonal": 84.0
+      },
+      "maker": "DJI",
+      "name": "DJI Mavic 3 Multispectral, RGB",
+      "source": "https://ag.dji.com/mavic-3-m/specs"
+    },
+    {
+      "id": "dji-mavic-3m-ms",
+      "imageHeight": 1944,
+      "imageWidth": 2592,
+      "lens": {
+        "viewAcross": 61.2,
+        "viewDown": 48.1
+      },
+      "maker": "DJI",
+      "name": "DJI Mavic 3 Multispectral, bands",
+      "source": "https://ag.dji.com/mavic-3-m/specs"
+    },
+    {
+      "id": "dji-mavic-3-pro",
+      "imageHeight": 3956,
+      "imageWidth": 5280,
+      "lens": {
+        "viewDiagonal": 84.0
+      },
+      "maker": "DJI",
+      "name": "DJI Mavic 3 Pro, Hasselblad",
+      "source": "https://www.dji.com/mavic-3-pro/specs"
+    },
+    {
+      "id": "sony-ilx-lr1-35",
+      "imageHeight": 6336,
+      "imageWidth": 9504,
+      "lens": {
+        "focalLength": 35.0,
+        "sensorHeight": 23.8,
+        "sensorWidth": 35.7
+      },
+      "maker": "Sony",
+      "name": "Sony ILX-LR1 with a 35 mm lens",
+      "source": "https://helpguide.sony.net/ilc/2390/v1/en/contents/221h_specifications.html"
+    },
+    {
+      "id": "sony-a7r4-35",
+      "imageHeight": 6336,
+      "imageWidth": 9504,
+      "lens": {
+        "focalLength": 35.0,
+        "sensorHeight": 23.8,
+        "sensorWidth": 35.7
+      },
+      "maker": "Sony",
+      "name": "Sony α7R IV with a 35 mm lens",
+      "source": "https://helpguide.sony.net/ilc/1930/v1/en/contents/TP0002728094.html"
+    },
+    {
+      "id": "phase-one-ixm-100-80",
+      "imageHeight": 8750,
+      "imageWidth": 11664,
+      "lens": {
+        "focalLength": 80.0,
+        "pixelSize": 3.76
+      },
+      "maker": "Phase One",
+      "name": "Phase One iXM-100 with an 80 mm lens",
+      "source": "https://www.phaseone.com/solutions/geospatial/ixm-100/"
+    },
+    {
+      "id": "micasense-rededge-p-ms",
+      "imageHeight": 1088,
+      "imageWidth": 1456,
+      "lens": {
+        "viewAcross": 50.0,
+        "viewDown": 38.0
+      },
+      "maker": "MicaSense",
+      "name": "MicaSense RedEdge-P, bands",
+      "source": "https://eaglenxt.com/rededge-p/"
+    },
+    {
+      "id": "micasense-rededge-p-pan",
+      "imageHeight": 2056,
+      "imageWidth": 2464,
+      "lens": {
+        "viewAcross": 44.0,
+        "viewDown": 38.0
+      },
+      "maker": "MicaSense",
+      "name": "MicaSense RedEdge-P, panchromatic",
+      "source": "https://eaglenxt.com/rededge-p/"
+    },
+    {
+      "id": "micasense-altum-pt-ms",
+      "imageHeight": 1544,
+      "imageWidth": 2064,
+      "lens": {
+        "viewAcross": 50.0,
+        "viewDown": 38.0
+      },
+      "maker": "MicaSense",
+      "name": "MicaSense Altum-PT, bands",
+      "source": "https://eaglenxt.com/altum-pt/"
+    },
+    {
+      "id": "micasense-altum-pt-pan",
+      "imageHeight": 3008,
+      "imageWidth": 4112,
+      "lens": {
+        "viewAcross": 46.0,
+        "viewDown": 35.0
+      },
+      "maker": "MicaSense",
+      "name": "MicaSense Altum-PT, panchromatic",
+      "source": "https://eaglenxt.com/altum-pt/"
+    },
+    {
+      "id": "micasense-altum-pt-thermal",
+      "imageHeight": 256,
+      "imageWidth": 320,
+      "lens": {
+        "viewAcross": 48.0,
+        "viewDown": 39.0
+      },
+      "maker": "MicaSense",
+      "name": "MicaSense Altum-PT, thermal",
+      "source": "https://eaglenxt.com/altum-pt/"
+    },
+    {
+      "id": "parrot-sequoia-rgb",
+      "imageHeight": 3456,
+      "imageWidth": 4608,
+      "lens": {
+        "viewAcross": 63.9,
+        "viewDown": null
+      },
+      "maker": "Parrot",
+      "name": "Parrot Sequoia, RGB",
+      "source": "https://www.parrot.com/assets/s3fs-public/2021-09/bd_bluegrass_productsheet_en_210x297_2018-03-01.pdf"
+    },
+    {
+      "id": "parrot-sequoia-ms",
+      "imageHeight": 960,
+      "imageWidth": 1280,
+      "lens": {
+        "viewAcross": 61.9,
+        "viewDown": null
+      },
+      "maker": "Parrot",
+      "name": "Parrot Sequoia, bands",
+      "source": "https://www.parrot.com/assets/s3fs-public/2021-09/bd_bluegrass_productsheet_en_210x297_2018-03-01.pdf"
+    }
+  ],
+  "kind": "adam-camera-list",
+  "read": "2026-12-18",
+  "version": 1
+}
